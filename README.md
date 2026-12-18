@@ -1,4 +1,4 @@
-<img width="955" height="159" alt="image" src="https://github.com/user-attachments/assets/93644eee-8cf6-40d1-b31f-aa9ede39e874" /># homework-Algorithm-16
+# homework-Algorithm-16
 Институт Информационных Технологий и Кибербезопасности
 Дисциплина: Алгоритмы и Структура Данных
 
@@ -26,6 +26,7 @@
 <br>Рисунок 2 - Задание для 11 варианта средний уровень
 
 Код:
+
 ```
 #include <iostream>
 #include <string>
@@ -179,6 +180,7 @@ int main() {
     return 0;
 }
 ```
+
 <br><br>
 <img width="955" height="159" alt="image" src="https://github.com/user-attachments/assets/2fac77e3-3d94-409a-a35a-79c99c916746" />
 <br>Рисунок 3 - Вывод кода
